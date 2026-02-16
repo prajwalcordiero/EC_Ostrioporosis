@@ -1,0 +1,9 @@
+# Dataset folder
+Osteoporosis Knee X-ray/
+
+# Ignore ALL model files (This covers both "best_" and the normal one)
+*.keras
+*.h5
+
+# Ignore Python cache
+__pycache__/

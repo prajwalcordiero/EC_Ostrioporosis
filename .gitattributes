@@ -1,0 +1,7 @@
+# LFS for Models (The files in your screenshot)
+*.keras filter=lfs diff=lfs merge=lfs -text
+*.h5    filter=lfs diff=lfs merge=lfs -text
+# LFS for Excel
+*.xlsx  filter=lfs diff=lfs merge=lfs -text
+# LFS for Zipped Data
+*.zip   filter=lfs diff=lfs merge=lfs -text
